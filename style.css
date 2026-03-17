@@ -1,0 +1,23 @@
+.map {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    width: 75%;
+}
+
+.legend {
+    background: rgb(255, 255, 255);
+    font-family: Arial, sans-serif;
+    padding-top: 15px;
+    padding-left: 15px;
+    width: 25%;
+}
+
+.legend-symbol {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    margin-right: 8px;
+    border-radius: 50%; /* makes circle */
+}
